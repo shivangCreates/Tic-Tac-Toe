@@ -1,0 +1,37 @@
+body{
+    background-image: url("background-img.jpg");
+}
+.game{
+    text-align: center;
+}
+h1{
+    background-color: yellow;
+    width: 50%;
+    margin-left: 25%;
+}
+#hint{
+    background-color: hotpink;
+    
+}
+h4{
+     background-color:rgb(255, 3, 3);
+    width: 20%;
+    margin-left: 40%;
+}
+h1,h4{
+            
+        }
+        table,tr,td{
+            border: 4px solid black;
+            border-collapse: collapse;
+            background-color: white;
+        }
+        table tr td{
+            height: 150px;
+            width: 150px;
+            text-align: center;
+            font-size: 120px;
+            font-weight: bold;
+            cursor: pointer;
+           
+        }
